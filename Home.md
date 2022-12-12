@@ -21,3 +21,5 @@ We need to figure out what fields in the database we want to keep. Most of it is
 We need to figure out if we want JSON or .SQL for assisting with visible tracking, since binaries can't exactly be compared side to side. Issue #4 for that.
 
 Once we've got the groundwork setup, we can move forward with the daunting task of updating/adding monster info. Time consuming, but a work that will be noticed by users and appreciated for, none the less.
+
+Due to this being a fork of the Windower LUA script repo, the location of the database is under addons/Infobar. I have to do some homework on whether or not everything else in the fork is necessary, though I do believe that it is the case.
