@@ -1,3 +1,7 @@
+# MOVED TO STANDLONE REPO. THIS FORK WILL BE USED IN THE FUTURE TO SHIP COMPLETE DATABASE UPDATES TO WINDOWER, IF ACCEPTED.
+
+NEW REPO IS AT (to be added).
+
 Welcome to what will hopefully be a long term home for the InfoBar Database Monster Improvement Program for Final Fantasy XI.
 
 The purpose behind this program is to provide for long term support for the database that is used as part of InfoBar. 
